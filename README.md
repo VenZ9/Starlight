@@ -35,7 +35,7 @@
      -o android/app/src/main/cpp/gen/starlight_engine.c \
      engine/starlight.goose
    ```
-4. Build the Android APK (`android/`, JDK 17, Android SDK 35, NDK 27, CMake 3.22.1):
+4. Build the Android APK (`android/`, JDK 17, Android SDK 35, `minSdk 28` / Android 9+, NDK 27, CMake 3.22.1):
    ```bash
    cd android && gradle assembleDebug
    ```
