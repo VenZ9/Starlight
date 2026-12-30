@@ -1,0 +1,27 @@
+# Generated Goose C / build artifacts
+android/app/src/main/cpp/gen/*.c
+android/app/src/main/cpp/gen/*.h
+android/app/src/main/cpp/gen/*.d
+build/
+out/
+*.o
+*.so
+*.a
+host_smoke
+
+# Gradle / Android
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+android/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store

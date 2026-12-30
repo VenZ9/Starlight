@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Starlight" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#0B0E17</item>
+        <item name="android:statusBarColor">#0B0E17</item>
+        <item name="android:navigationBarColor">#0B0E17</item>
+        <item name="colorPrimary">#68A8FF</item>
+        <item name="colorAccent">#9D7BFF</item>
+    </style>
+
+    <style name="Theme.Starlight.Fullscreen" parent="Theme.Starlight">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
